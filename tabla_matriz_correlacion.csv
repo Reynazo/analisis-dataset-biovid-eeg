@@ -1,0 +1,8 @@
+,class_id,ecg_bpm,gsr_peaks_count,gsr_max_amplitude,emg_trapezius_auc,emg_corrugator_auc,emg_zygomaticus_auc
+class_id,1.0,0.08,-0.05,0.02,-0.02,0.02,0.18
+ecg_bpm,0.08,1.0,0.01,0.09,-0.06,0.01,0.1
+gsr_peaks_count,-0.05,0.01,1.0,0.54,-0.01,0.03,0.01
+gsr_max_amplitude,0.02,0.09,0.54,1.0,-0.01,0.03,0.13
+emg_trapezius_auc,-0.02,-0.06,-0.01,-0.01,1.0,0.0,-0.0
+emg_corrugator_auc,0.02,0.01,0.03,0.03,0.0,1.0,0.09
+emg_zygomaticus_auc,0.18,0.1,0.01,0.13,-0.0,0.09,1.0

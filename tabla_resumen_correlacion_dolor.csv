@@ -1,0 +1,7 @@
+Variable,Correlacion_con_Dolor
+emg_zygomaticus_auc,0.175
+ecg_bpm,0.079
+emg_corrugator_auc,0.023
+gsr_max_amplitude,0.02
+emg_trapezius_auc,-0.016
+gsr_peaks_count,-0.047
